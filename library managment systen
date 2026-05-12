@@ -1,0 +1,36 @@
+book=[]
+print("____welcome to library managment system____")
+print("1.add book")
+print("2.view the book")
+print("3.remove the book")
+print("4.search book")
+print("5.exit")
+choice=int(input("enter your choice: "))
+if choice==1:
+    book=input("enter the book name: ")
+    book.append(book)
+    print("book added successfully")
+elif choice==2:
+    if len(book)<=0:
+        print("invalid input")
+    else:
+        print("book avalable")
+        for i in range(len(book)):
+            print(i+1,".",book[i])
+elif choice==3:
+    remove=input("enter the book name to remove")
+    if remove in book:
+        books.remove(remove)
+        print("book removed successfully")
+    else:
+        print("book is not found")
+elif choice==4:
+    search=input("enter book name to search: ")
+    if search in book:
+        print(search,"is available in search: ")
+    else:
+        print("book is not found")
+elif choice==5:
+    print("program ended")
+else:
+    print("invalid input")
